@@ -46,8 +46,7 @@ All output data (JSON grid search results, PNG simulation visualizations) lives 
 ## Running an Experiment
 
 ```bash
-cd experiments/<directory>
-python <script>.py
+uv run python experiments/<directory>/<script>.py
 ```
 
-Scripts depend on `amm_competition` being installed (`pip install -e .`) and the Rust engine being built (`cd amm_sim_rs && maturin develop --release`).
+Scripts depend on the environment set up in the top-level README (`uv sync --extra dev`, which also builds the Rust engine).
