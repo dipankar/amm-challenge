@@ -4,7 +4,7 @@ use pyo3::prelude::*;
 use std::collections::HashMap;
 
 /// Lightweight step result for charting (minimal memory footprint).
-#[pyclass]
+#[pyclass(skip_from_py_object)]
 #[derive(Debug, Clone)]
 pub struct LightweightStepResult {
     /// Simulation step number
@@ -39,7 +39,7 @@ impl LightweightStepResult {
 }
 
 /// Lightweight simulation result for charting.
-#[pyclass]
+#[pyclass(skip_from_py_object)]
 #[derive(Debug, Clone)]
 pub struct LightweightSimResult {
     /// Seed used for this simulation
@@ -123,7 +123,7 @@ impl LightweightSimResult {
 }
 
 /// Batch result containing all simulation results.
-#[pyclass]
+#[pyclass(skip_from_py_object)]
 #[derive(Debug, Clone)]
 pub struct BatchSimulationResult {
     /// Individual simulation results

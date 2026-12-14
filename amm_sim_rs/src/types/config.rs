@@ -3,7 +3,7 @@
 use pyo3::prelude::*;
 
 /// Configuration for a simulation run.
-#[pyclass]
+#[pyclass(from_py_object)]
 #[derive(Debug, Clone)]
 pub struct SimulationConfig {
     /// Number of simulation steps
