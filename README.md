@@ -53,7 +53,7 @@ uv run amm-match run contracts/src/StarterStrategy.sol --simulations 10
 uv run amm-match validate contracts/src/SigmaAdaptiveStrategy.sol
 
 # Engine tests
-uv run pytest
+uv run pytest tests
 ```
 
 If you edit the Rust engine, rebuild it with `uv run maturin develop --release -m amm_sim_rs/Cargo.toml`. Without `--simulations`, `amm-match run` uses the challenge default of 1000.
